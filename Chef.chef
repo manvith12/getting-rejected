@@ -1,0 +1,13 @@
+Polite Pie.
+
+Ingredients.
+say something of string.
+polite of string.
+
+Method.
+Put "Say something:" into say something.
+Mix say something into polite.
+If polite contains "please",
+    Serve "Thank you for being polite. Still no."
+Else,
+    Serve "I'm sorry, I can't assist with it. You weren't polite. Try again."
